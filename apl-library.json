@@ -1,0 +1,20 @@
+{
+  "name": "zoorik",
+  "package": "zoorik",
+  "version": "1.0.0",
+  "title": "مكتبة zoorik — مكتبة zoorik للغة APL للغة APL",
+  "description": "مكتبة zoorik للغة APL. كلمات عربية للغة APL تلف حزمة zoorik.",
+  "entry": "zoorik_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zoorik"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zoorik"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zoorik"
+}
